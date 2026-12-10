@@ -19,11 +19,11 @@
     "escape-string-regexp": "^2.0.0",
     "jquery": "^3.6.0",
     "lodash": "^4.17.21",
-    "node-notifier": "^10.0.0",
+    "node-notifier": "^12.1.0",
     "p-map": "^2.1.0",
     "timeout-as-promise": "^1.0.0",
     "url-parse": "^1.5.9",
-    "uuid": "^3.4.0",
+    "uuid": "^14.0.3",
     "vue": "^2.6.14",
     "vue-i18n": "^8.25.0",
     "vuedraggable": "^2.24.3"
